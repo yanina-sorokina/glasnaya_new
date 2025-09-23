@@ -1,6 +1,6 @@
 # Анализ данных для текста о дефиците акушерок «Пациентка мучается, а ты не в силах ничего изменить» (English version below)
 
-Этот репозиторий содержит данные, код и результаты, которые подтверждают части текста о нехватке акушерок и акушеров-гинекологов [«Пациентка мучается, а ты не в силах ничего изменить»](https://friendly2.me/support/glasnaya/), опубликованного **15/09/2025**. Пожалуйста, прочитайте сам текст, содержащий важный контекст и подробности, прежде чем продолжить.
+Этот репозиторий содержит данные, код и результаты, которые подтверждают части текста о нехватке акушерок и акушеров-гинекологов [«Пациентка мучается, а ты не в силах ничего изменить»](http://storage.googleapis.com/kldscp/glasnaya.media/2025/09/17/paczientka-muchaetsya-a-ty-ne-v-silah-nichego-izmenit), опубликованного **17/09/2025**. Пожалуйста, прочитайте сам текст, содержащий важный контекст и подробности, прежде чем продолжить.
 
 ## Данные
 
@@ -57,9 +57,9 @@
 
 Напишите Янине Сорокиной по адресу yanina.sorokina@protonmail.com
 
-# Analysis of the shortage of obstetricians and gynecologists — September 15th, 2025
+# Analysis of the shortage of obstetricians and gynecologists — September 17th, 2025
 
-This repository contains data, analytic code, and findings that support portions of the article about the shortage of obstetricians and gynecologists, “[Patient Is Suffering, and You Are Powerless to Change Anything”](https://friendly2.me/support/glasnaya/),” published **September 15th, 2025**. Please read that article, which contains important context and details, before proceeding.
+This repository contains data, analytic code, and findings that support portions of the article about the shortage of obstetricians and gynecologists, “[Patient Is Suffering, and You Are Powerless to Change Anything”](http://storage.googleapis.com/kldscp/glasnaya.media/2025/09/17/paczientka-muchaetsya-a-ty-ne-v-silah-nichego-izmenit),” published **September 17th, 2025**. Please read that article, which contains important context and details, before proceeding.
 
 ## Data
 
